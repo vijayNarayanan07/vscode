@@ -1,0 +1,160 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "f0d8e7fcd9504e3ca08bca1d794bf5cf2ab40819",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 31,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 31,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143900105223000,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 29,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 29,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/fast4.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_probable",
+          "confidenceBand": "medium",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [
+            "X_OVERLAPPING_SESSIONS"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.79,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_probable",
+          "confidenceBand": "medium",
+          "endLine": 14,
+          "endLineExclusive": 15,
+          "limitingBasis": [
+            "X_OVERLAPPING_SESSIONS"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.79,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_probable",
+          "confidenceBand": "medium",
+          "endLine": 18,
+          "endLineExclusive": 19,
+          "limitingBasis": [
+            "X_OVERLAPPING_SESSIONS"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.79,
+          "scoreProfile": "score-v1",
+          "startLine": 16,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_probable",
+          "confidenceBand": "medium",
+          "endLine": 28,
+          "endLineExclusive": 29,
+          "limitingBasis": [
+            "X_OVERLAPPING_SESSIONS"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.79,
+          "scoreProfile": "score-v1",
+          "startLine": 20,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_probable",
+          "confidenceBand": "medium",
+          "endLine": 33,
+          "endLineExclusive": 34,
+          "limitingBasis": [
+            "X_OVERLAPPING_SESSIONS"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.79,
+          "scoreProfile": "score-v1",
+          "startLine": 30,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 2,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 2,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/slow2.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_probable",
+          "confidenceBand": "medium",
+          "endLine": 2,
+          "endLineExclusive": 3,
+          "limitingBasis": [
+            "X_OVERLAPPING_SESSIONS"
+          ],
+          "operation": "Bash",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.79,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    },
+    {
+      "adapterId": "vscode-copilot",
+      "toolId": "vscode-copilot"
+    }
+  ]
+}
