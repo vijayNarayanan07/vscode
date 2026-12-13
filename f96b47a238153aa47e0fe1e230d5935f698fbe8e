@@ -1,0 +1,115 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "f96b47a238153aa47e0fe1e230d5935f698fbe8e",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 18,
+    "excluded": 0,
+    "linkedPct": 0.0,
+    "mixed": 0,
+    "unknown": 18
+  },
+  "coverageBand": "low",
+  "derivedAt": 1797143892799377200,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 10
+      },
+      "path": "retest/chunk.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 9,
+          "endLineExclusive": 10,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 12,
+          "endLineExclusive": 13,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 11,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 8,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 8
+      },
+      "path": "retest/clamp.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 9,
+          "endLineExclusive": 10,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": []
+}
