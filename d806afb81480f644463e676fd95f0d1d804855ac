@@ -1,0 +1,724 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "d806afb81480f644463e676fd95f0d1d804855ac",
+  "counts": {
+    "ai_direct": 120,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
+    "eligible": 120,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143901492969400,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/abs.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/add.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/avg.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/div.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/max.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/min.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/mod.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/mul.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/neg.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/pow.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/sign.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/many/sub.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
