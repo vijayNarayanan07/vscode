@@ -1,0 +1,118 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "22e8fb2184e9397f134648d58f14f722e0dce654",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 9,
+    "deterministicPct": 100.0,
+    "eligible": 9,
+    "excluded": 3,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143889944543700,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": null,
+        "eligible": 0,
+        "excluded": 2,
+        "linkedPct": null,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/__pycache__/x.cpython-311.pyc",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "excluded",
+          "confidenceBand": "none",
+          "endLine": 2,
+          "endLineExclusive": 3,
+          "exclusionClassifier": "exclusion-v1",
+          "exclusionReason": "GENERATED_BYTECODE",
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": null,
+        "eligible": 0,
+        "excluded": 1,
+        "linkedPct": null,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/package-lock.json",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "excluded",
+          "confidenceBand": "none",
+          "endLine": 1,
+          "endLineExclusive": 2,
+          "exclusionClassifier": "exclusion-v1",
+          "exclusionReason": "LOCKFILE",
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 9,
+        "deterministicPct": 100.0,
+        "eligible": 9,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/slugify.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 9,
+          "endLineExclusive": 10,
+          "limitingBasis": [],
+          "operation": "Bash",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
