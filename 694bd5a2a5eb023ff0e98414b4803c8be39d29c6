@@ -1,0 +1,51 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "694bd5a2a5eb023ff0e98414b4803c8be39d29c6",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 2,
+    "excluded": 0,
+    "linkedPct": 0.0,
+    "mixed": 0,
+    "unknown": 2
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143873590584400,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 2,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 2
+      },
+      "path": "src/vs/base/common/strings.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 1426,
+          "endLineExclusive": 1427,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 1425,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": []
+}
