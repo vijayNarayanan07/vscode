@@ -1,0 +1,186 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "e1917cade8de80f2f5223734382c47f1f9827d3d",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 2,
+    "excluded": 0,
+    "linkedPct": 0.0,
+    "mixed": 0,
+    "unknown": 2
+  },
+  "coverageBand": "low",
+  "derivedAt": 1797143906741612500,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 2,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 2
+      },
+      "path": "retest/moved/abs2.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 1,
+          "endLineExclusive": 2,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 2,
+          "endLineExclusive": 3,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 2,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 3,
+          "endLineExclusive": 4,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 3,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 4,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 6,
+          "endLineExclusive": 7,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 7,
+          "endLineExclusive": 8,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 7,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 8,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 9,
+          "endLineExclusive": 10,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 10,
+          "endLineExclusive": 11,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 10,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 11,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 14,
+          "endLineExclusive": 15,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 13,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
