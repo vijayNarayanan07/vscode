@@ -1,0 +1,1052 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "b1a6fd424d42edad66bcc2ca181c84acac6021c0",
+  "counts": {
+    "ai_direct": 41,
+    "ai_probable": 0,
+    "ai_strong": 110,
+    "deterministicPct": 92.6,
+    "eligible": 163,
+    "excluded": 0,
+    "linkedPct": 93.9,
+    "mixed": 2,
+    "unknown": 10
+  },
+  "coverageBand": "low",
+  "derivedAt": 1797143888453610800,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 26,
+        "deterministicPct": 68.4,
+        "eligible": 38,
+        "excluded": 0,
+        "linkedPct": 73.7,
+        "mixed": 2,
+        "unknown": 10
+      },
+      "path": "retest/textStats.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 19,
+          "endLineExclusive": 20,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 13,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 23,
+          "endLineExclusive": 24,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 21,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "mixed",
+          "confidenceBand": "high",
+          "endLine": 24,
+          "endLineExclusive": 25,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "CONFLICTING_EVIDENCE",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 24,
+          "supportingBasis": [
+            "EXACT_FRAGMENT_MATCH"
+          ]
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 28,
+          "endLineExclusive": 29,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 26,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "mixed",
+          "confidenceBand": "high",
+          "endLine": 29,
+          "endLineExclusive": 30,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "CONFLICTING_EVIDENCE",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 29,
+          "supportingBasis": [
+            "EXACT_FRAGMENT_MATCH"
+          ]
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 32,
+          "endLineExclusive": 33,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 30,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 43,
+          "endLineExclusive": 44,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT"
+          ],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 34,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 41,
+        "ai_probable": 0,
+        "ai_strong": 84,
+        "deterministicPct": 100.0,
+        "eligible": 125,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/tokenizer.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 10,
+          "endLineExclusive": 11,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 11,
+          "endLineExclusive": 12,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 11,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 13,
+          "endLineExclusive": 14,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 13,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 28,
+          "endLineExclusive": 29,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 14,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 29,
+          "endLineExclusive": 30,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 29,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 31,
+          "endLineExclusive": 32,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 31,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 32,
+          "endLineExclusive": 33,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 32,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 33,
+          "endLineExclusive": 34,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 33,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 34,
+          "endLineExclusive": 35,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 34,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 35,
+          "endLineExclusive": 36,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 35,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 39,
+          "endLineExclusive": 40,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 37,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 40,
+          "endLineExclusive": 41,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 40,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 42,
+          "endLineExclusive": 43,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 42,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 43,
+          "endLineExclusive": 44,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 43,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 47,
+          "endLineExclusive": 48,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 45,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 48,
+          "endLineExclusive": 49,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 48,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 52,
+          "endLineExclusive": 53,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 50,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 53,
+          "endLineExclusive": 54,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 53,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 55,
+          "endLineExclusive": 56,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 55,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 56,
+          "endLineExclusive": 57,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 56,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 58,
+          "endLineExclusive": 59,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 57,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 59,
+          "endLineExclusive": 60,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 59,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 61,
+          "endLineExclusive": 62,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 61,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 62,
+          "endLineExclusive": 63,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 62,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 63,
+          "endLineExclusive": 64,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 63,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 64,
+          "endLineExclusive": 65,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 64,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 67,
+          "endLineExclusive": 68,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 66,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 68,
+          "endLineExclusive": 69,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 68,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 70,
+          "endLineExclusive": 71,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 70,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 71,
+          "endLineExclusive": 72,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 71,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 79,
+          "endLineExclusive": 80,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 73,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 80,
+          "endLineExclusive": 81,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 80,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 83,
+          "endLineExclusive": 84,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 82,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 88,
+          "endLineExclusive": 89,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 85,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 89,
+          "endLineExclusive": 90,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 89,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 92,
+          "endLineExclusive": 93,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 91,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 93,
+          "endLineExclusive": 94,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 93,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 97,
+          "endLineExclusive": 98,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 95,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 98,
+          "endLineExclusive": 99,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 98,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 102,
+          "endLineExclusive": 103,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 100,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 103,
+          "endLineExclusive": 104,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 103,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 106,
+          "endLineExclusive": 107,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 104,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 107,
+          "endLineExclusive": 108,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 107,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 108,
+          "endLineExclusive": 109,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 108,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 109,
+          "endLineExclusive": 110,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 109,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 113,
+          "endLineExclusive": 114,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 111,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 114,
+          "endLineExclusive": 115,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 114,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 116,
+          "endLineExclusive": 117,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 116,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 117,
+          "endLineExclusive": 118,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 117,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 131,
+          "endLineExclusive": 132,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 119,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 133,
+          "endLineExclusive": 134,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 132,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 134,
+          "endLineExclusive": 135,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 134,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 135,
+          "endLineExclusive": 136,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 135,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 140,
+          "endLineExclusive": 141,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 137,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 146,
+          "endLineExclusive": 147,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 142,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 147,
+          "endLineExclusive": 148,
+          "limitingBasis": [
+            "CONFLICTING_EVIDENCE"
+          ],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 147,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    },
+    {
+      "adapterId": "vscode-copilot",
+      "toolId": "vscode-copilot"
+    }
+  ]
+}
