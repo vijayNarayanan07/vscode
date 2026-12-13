@@ -2,296 +2,169 @@
   "algorithmVersion": "deterministic-v1",
   "commit": "5a0d3ee64c62a14fa4f0b27875274fefe995532d",
   "counts": {
-    "ai_direct": 0,
+    "ai_direct": 21,
     "ai_probable": 0,
-    "ai_strong": 16,
-    "deterministicPct": 76.2,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
     "eligible": 21,
     "excluded": 0,
-    "linkedPct": 76.2,
+    "linkedPct": 100.0,
     "mixed": 0,
-    "unknown": 5
+    "unknown": 0
   },
   "coverageBand": "high",
-  "derivedAt": 1796982080475059400,
+  "derivedAt": 1797143916653844300,
   "files": [
     {
       "counts": {
-        "ai_direct": 0,
+        "ai_direct": 21,
         "ai_probable": 0,
-        "ai_strong": 16,
-        "deterministicPct": 76.2,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
         "eligible": 21,
         "excluded": 0,
-        "linkedPct": 76.2,
+        "linkedPct": 100.0,
         "mixed": 0,
-        "unknown": 5
+        "unknown": 0
       },
       "path": "retest/rateLimiter.ts",
       "ranges": [
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 19,
           "endLineExclusive": 20,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 18,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 30,
           "endLineExclusive": 31,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 30,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 38,
           "endLineExclusive": 39,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 38,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 40,
           "endLineExclusive": 41,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 40,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
-          "endLine": 54,
-          "endLineExclusive": 55,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "endLine": 55,
+          "endLineExclusive": 56,
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 53,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "unknown",
-          "confidenceBand": "none",
-          "endLine": 55,
-          "endLineExclusive": 56,
-          "limitingBasis": [
-            "CONFLICTING_EVIDENCE"
-          ],
-          "operation": "apply_patch",
-          "score": null,
-          "scoreProfile": "score-v1",
-          "startLine": 55,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
-          "endLine": 59,
-          "endLineExclusive": 60,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "endLine": 64,
+          "endLineExclusive": 65,
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 58,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "unknown",
-          "confidenceBand": "none",
-          "endLine": 60,
-          "endLineExclusive": 61,
-          "limitingBasis": [
-            "CONFLICTING_EVIDENCE"
-          ],
-          "operation": "apply_patch",
-          "score": null,
-          "scoreProfile": "score-v1",
-          "startLine": 60,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
-          "confidenceBand": "high",
-          "endLine": 61,
-          "endLineExclusive": 62,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
-          "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
-          "scoreProfile": "score-v1",
-          "startLine": 61,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "unknown",
-          "confidenceBand": "none",
-          "endLine": 62,
-          "endLineExclusive": 63,
-          "limitingBasis": [
-            "CONFLICTING_EVIDENCE"
-          ],
-          "operation": "apply_patch",
-          "score": null,
-          "scoreProfile": "score-v1",
-          "startLine": 62,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
-          "confidenceBand": "high",
-          "endLine": 63,
-          "endLineExclusive": 64,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
-          "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
-          "scoreProfile": "score-v1",
-          "startLine": 63,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "unknown",
-          "confidenceBand": "none",
-          "endLine": 64,
-          "endLineExclusive": 65,
-          "limitingBasis": [
-            "CONFLICTING_EVIDENCE"
-          ],
-          "operation": "apply_patch",
-          "score": null,
-          "scoreProfile": "score-v1",
-          "startLine": 64,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 77,
           "endLineExclusive": 78,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 77,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
-          "endLine": 83,
-          "endLineExclusive": 84,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "endLine": 84,
+          "endLineExclusive": 85,
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 82,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "unknown",
-          "confidenceBand": "none",
-          "endLine": 84,
-          "endLineExclusive": 85,
-          "limitingBasis": [
-            "CONFLICTING_EVIDENCE"
-          ],
-          "operation": "apply_patch",
-          "score": null,
-          "scoreProfile": "score-v1",
-          "startLine": 84,
-          "supportingBasis": []
-        },
-        {
-          "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 86,
           "endLineExclusive": 87,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 86,
           "supportingBasis": []
         },
         {
           "algorithmProfile": "deterministic-v1",
-          "category": "ai_strong",
+          "category": "ai_direct",
           "confidenceBand": "high",
           "endLine": 115,
           "endLineExclusive": 116,
-          "limitingBasis": [
-            "X_DELAYED_COMMIT"
-          ],
+          "limitingBasis": [],
           "operation": "apply_patch",
-          "primaryBasis": "EXACT_FRAGMENT_MATCH",
-          "score": 0.92,
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
           "scoreProfile": "score-v1",
           "startLine": 115,
           "supportingBasis": []
@@ -299,7 +172,7 @@
       ]
     }
   ],
-  "lineSurvivalVersion": "unobserved-position-mapped-v5",
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
   "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
   "schemaVersion": 1,
   "tools": [
