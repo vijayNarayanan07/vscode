@@ -1,130 +1,72 @@
 {
+  "algorithmVersion": "deterministic-v1",
   "commit": "f0dce1fcaaf413eaa7b200107baa30e67bf53a55",
-  "lines": {
-    "attributions": [
-      {
-        "algorithmProfile": "deterministic-v1",
-        "category": "ai_direct",
-        "confidenceBand": "high",
-        "endLine": 24,
-        "endLineExclusive": 25,
-        "limitingBasis": [],
-        "operation": "apply_patch",
-        "path": "retest/textStats.ts",
-        "primaryBasis": "DIRECT_AGENT_PATCH",
-        "score": 0.99,
-        "scoreProfile": "score-v1",
-        "source": {
-          "adapterId": "vscode-copilot",
-          "sessionRef": "custom_call_78jJ7CDPi4g4mtADYF2scDZ0",
-          "toolId": "vscode-copilot"
-        },
-        "startLine": 24,
-        "supportingBasis": []
-      },
-      {
-        "algorithmProfile": "deterministic-v1",
-        "category": "ai_direct",
-        "confidenceBand": "high",
-        "endLine": 31,
-        "endLineExclusive": 32,
-        "limitingBasis": [],
-        "operation": "apply_patch",
-        "path": "retest/textStats.ts",
-        "primaryBasis": "DIRECT_AGENT_PATCH",
-        "score": 0.99,
-        "scoreProfile": "score-v1",
-        "source": {
-          "adapterId": "vscode-copilot",
-          "sessionRef": "custom_call_78jJ7CDPi4g4mtADYF2scDZ0",
-          "toolId": "vscode-copilot"
-        },
-        "startLine": 29,
-        "supportingBasis": []
-      }
-    ],
-    "commit": "f0dce1fcaaf413eaa7b200107baa30e67bf53a55",
-    "files": [
-      {
-        "lines": [
-          {
-            "hash": "bbe5815bae0bf5eb",
-            "label": "d",
-            "line": 24
-          },
-          {
-            "hash": "6d414fd4c7f5ae16",
-            "label": "d",
-            "line": 29
-          },
-          {
-            "hash": "690543c3a995ff87",
-            "label": "d",
-            "line": 30
-          },
-          {
-            "hash": "8daad2cfe89fd838",
-            "label": "d",
-            "line": 31
-          }
-        ],
-        "path": "retest/textStats.ts"
-      }
-    ],
-    "line_survival_version": "unobserved-position-mapped-v5",
-    "repo_id": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
-    "schema": "prov.lines/0.1",
-    "totals": {
-      "ai_direct": 4,
-      "ai_probable": 0,
-      "ai_strong": 0,
-      "e": 4,
-      "mixed": 0,
-      "unknown": 0
-    }
+  "counts": {
+    "ai_direct": 4,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
+    "eligible": 4,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
   },
-  "repo_id": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
-  "report": {
-    "commit": "f0dce1fcaaf413eaa7b200107baa30e67bf53a55",
-    "coverage": "high",
-    "coverage_unobserved_lines": 0,
-    "files": [
-      {
+  "coverageBand": "high",
+  "derivedAt": 1797143913821092800,
+  "files": [
+    {
+      "counts": {
         "ai_direct": 4,
         "ai_probable": 0,
         "ai_strong": 0,
-        "e": 4,
-        "evidence": "exact",
+        "deterministicPct": 100.0,
+        "eligible": 4,
         "excluded": 0,
+        "linkedPct": 100.0,
         "mixed": 0,
-        "path": "retest/textStats.ts",
         "unknown": 0
-      }
-    ],
-    "parent": "d61f1a0898bb37a6853c7e1747b24a4a7c980de8",
-    "patch_id": "45a904280643b361659b7c8fd8f720f3ecb586b1",
-    "repo_id": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
-    "rewrite": {
-      "carried_lines": 0,
-      "method": "none",
-      "sources": []
-    },
-    "schema": "prov.commit/0.1",
-    "totals": {
-      "ai_deterministic_pct": 100.0,
-      "ai_direct": 4,
-      "ai_linked_pct": 100.0,
-      "ai_probable": 0,
-      "ai_strong": 0,
-      "e": 4,
-      "excluded": 0,
-      "mixed": 0,
-      "unknown": 0,
-      "unreadable_files": 0
+      },
+      "path": "retest/textStats.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 24,
+          "endLineExclusive": 25,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 24,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 31,
+          "endLineExclusive": 32,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 29,
+          "supportingBasis": []
+        }
+      ]
     }
-  },
-  "schema": "prov.commit-note/0.1",
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
   "tools": [
-    "vscode-copilot"
+    {
+      "adapterId": "vscode-copilot",
+      "toolId": "vscode-copilot"
+    }
   ]
 }
