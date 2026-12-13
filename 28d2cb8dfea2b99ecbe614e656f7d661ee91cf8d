@@ -1,0 +1,58 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "28d2cb8dfea2b99ecbe614e656f7d661ee91cf8d",
+  "counts": {
+    "ai_direct": 1,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
+    "eligible": 1,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143885436181000,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 1,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 1,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "src/vs/base/common/arrays.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 951,
+          "endLineExclusive": 952,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 951,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
