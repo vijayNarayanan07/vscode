@@ -1,0 +1,92 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "0d82abd682ea5da1cb91506eaa0d53130c934683",
+  "counts": {
+    "ai_direct": 10,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
+    "eligible": 10,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143912401909500,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/late2.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 7,
+          "endLineExclusive": 8,
+          "limitingBasis": [
+            "X_DELAYED_COMMIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.98,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 10,
+          "endLineExclusive": 11,
+          "limitingBasis": [
+            "X_DELAYED_COMMIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.98,
+          "scoreProfile": "score-v1",
+          "startLine": 9,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 12,
+          "endLineExclusive": 13,
+          "limitingBasis": [
+            "X_DELAYED_COMMIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.98,
+          "scoreProfile": "score-v1",
+          "startLine": 12,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
