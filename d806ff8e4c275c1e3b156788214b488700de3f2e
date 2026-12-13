@@ -1,0 +1,78 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "d806ff8e4c275c1e3b156788214b488700de3f2e",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 1,
+    "deterministicPct": 50.0,
+    "eligible": 2,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 1,
+    "unknown": 0
+  },
+  "coverageBand": "low",
+  "derivedAt": 1797143880838341500,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 1,
+        "deterministicPct": 50.0,
+        "eligible": 2,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 1,
+        "unknown": 0
+      },
+      "path": "src/vs/base/common/errors.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 359,
+          "endLineExclusive": 360,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 359,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "mixed",
+          "confidenceBand": "high",
+          "endLine": 360,
+          "endLineExclusive": 361,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "CONFLICTING_EVIDENCE",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 360,
+          "supportingBasis": [
+            "EXACT_FRAGMENT_MATCH"
+          ]
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
