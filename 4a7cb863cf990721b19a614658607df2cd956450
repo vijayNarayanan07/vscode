@@ -1,0 +1,100 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "4a7cb863cf990721b19a614658607df2cd956450",
+  "counts": {
+    "ai_direct": 23,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
+    "eligible": 23,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797143897442607300,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 23,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 23,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "retest/fast.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 13,
+          "endLineExclusive": 14,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 23,
+          "endLineExclusive": 24,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 15,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 26,
+          "endLineExclusive": 27,
+          "limitingBasis": [],
+          "operation": "create_file",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 25,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "vscode-copilot",
+      "toolId": "vscode-copilot"
+    }
+  ]
+}
