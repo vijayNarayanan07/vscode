@@ -13,7 +13,7 @@
     "unknown": 0
   },
   "coverageBand": "high",
-  "derivedAt": 1797143876474176800,
+  "derivedAt": 1797322030102864300,
   "files": [
     {
       "counts": {
@@ -46,7 +46,7 @@
       ]
     }
   ],
-  "lineSurvivalVersion": "unobserved-position-mapped-v6",
+  "lineSurvivalVersion": "unobserved-position-mapped-v7",
   "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
   "schemaVersion": 1,
   "tools": [
