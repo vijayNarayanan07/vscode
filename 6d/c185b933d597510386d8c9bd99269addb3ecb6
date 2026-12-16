@@ -1,0 +1,21 @@
+src/vs/base/common/clampDemoNotes.md
+  s_aa8e25e4eb0872::t_05319c346948f1 1-3
+src/vs/base/common/numbers.ts
+  s_aa8e25e4eb0872::t_786a1eaf6117ba 122-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "6dc185b933d597510386d8c9bd99269addb3ecb6",
+  "prompts": {},
+  "sessions": {
+    "s_aa8e25e4eb0872": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c7f0dc9f-5e15-4de3-b096-fb75843768e1",
+        "model": "unknown"
+      },
+      "human_author": "vijay narayanan <vijaynarayanan027@gmail.com>"
+    }
+  }
+}
