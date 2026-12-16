@@ -119,3 +119,14 @@ export function randomChance(p: number): boolean {
 	assert(p >= 0 && p <= 1, 'p must be between 0 and 1');
 	return Math.random() < p;
 }
+
+/** Clamps a value between min and max (inclusive). */
+export function clampDemoValue(value: number, min: number, max: number): number {
+	if (value < min) {
+		return min;
+	}
+	if (value > max) {
+		return max;
+	}
+	return value;
+}
