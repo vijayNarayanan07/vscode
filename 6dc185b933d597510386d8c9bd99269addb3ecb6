@@ -1,0 +1,88 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "6dc185b933d597510386d8c9bd99269addb3ecb6",
+  "counts": {
+    "ai_direct": 13,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 100.0,
+    "eligible": 13,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1797403790535346300,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 3,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 3,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "src/vs/base/common/clampDemoNotes.md",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 3,
+          "endLineExclusive": 4,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 10,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 100.0,
+        "eligible": 10,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "src/vs/base/common/numbers.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 132,
+          "endLineExclusive": 133,
+          "limitingBasis": [],
+          "operation": "apply_patch",
+          "primaryBasis": "DIRECT_AGENT_PATCH",
+          "score": 0.99,
+          "scoreProfile": "score-v1",
+          "startLine": 123,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v7",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "vscode-copilot",
+      "toolId": "vscode-copilot"
+    }
+  ]
+}
