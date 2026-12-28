@@ -1,0 +1,51 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "d167d022db905dedaff12702523f1d1ae9515d87",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 1,
+    "excluded": 0,
+    "linkedPct": 0.0,
+    "mixed": 0,
+    "unknown": 1
+  },
+  "coverageBand": "low",
+  "derivedAt": 1797403840270970100,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 1,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 1
+      },
+      "path": "src/vs/base/common/clampDemoNotes.md",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 4,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v7",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": []
+}
