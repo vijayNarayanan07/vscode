@@ -1,0 +1,66 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "47969bde1fc5e8560b103bd8fab79b8a1da3cd42",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 1,
+    "excluded": 10000,
+    "linkedPct": 0.0,
+    "mixed": 0,
+    "unknown": 1
+  },
+  "coverageBand": "high",
+  "derivedAt": 1798425689438698300,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 1,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 1
+      },
+      "path": ".github/actions/restore-wsl-installer/action.yml",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 8,
+          "endLineExclusive": 9,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 8,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": null,
+        "eligible": 0,
+        "excluded": 10000,
+        "linkedPct": null,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "test/fixtures/large-line-oriented-fixture.jsonl",
+      "ranges": []
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v8",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": []
+}
