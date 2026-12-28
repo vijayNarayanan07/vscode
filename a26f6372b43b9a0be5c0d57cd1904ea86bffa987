@@ -1,0 +1,282 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "a26f6372b43b9a0be5c0d57cd1904ea86bffa987",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 43,
+    "deterministicPct": 95.6,
+    "eligible": 45,
+    "excluded": 0,
+    "linkedPct": 97.8,
+    "mixed": 1,
+    "unknown": 1
+  },
+  "coverageBand": "low",
+  "derivedAt": 1798453142263424800,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 1,
+        "excluded": 0,
+        "linkedPct": 0.0,
+        "mixed": 0,
+        "unknown": 1
+      },
+      "path": ".github/hooks/build.json.disabled",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 17,
+          "endLineExclusive": 18,
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 17,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 43,
+        "deterministicPct": 97.7,
+        "eligible": 44,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 1,
+        "unknown": 0
+      },
+      "path": "provtest4.ts",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 6,
+          "endLineExclusive": 7,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "mixed",
+          "confidenceBand": "high",
+          "endLine": 7,
+          "endLineExclusive": 8,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "CONFLICTING_EVIDENCE",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 7,
+          "supportingBasis": [
+            "EXACT_FRAGMENT_MATCH"
+          ]
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 9,
+          "endLineExclusive": 10,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 8,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 14,
+          "endLineExclusive": 15,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 11,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 19,
+          "endLineExclusive": 20,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 16,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 24,
+          "endLineExclusive": 25,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 21,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 29,
+          "endLineExclusive": 30,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 26,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 34,
+          "endLineExclusive": 35,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 31,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 39,
+          "endLineExclusive": 40,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 36,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 44,
+          "endLineExclusive": 45,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 41,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 49,
+          "endLineExclusive": 50,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 46,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 54,
+          "endLineExclusive": 55,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE"
+          ],
+          "operation": "apply_patch",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 51,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v8",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "codex",
+      "toolId": "codex"
+    }
+  ]
+}
