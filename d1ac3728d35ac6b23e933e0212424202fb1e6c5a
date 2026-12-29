@@ -1,0 +1,130 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "d1ac3728d35ac6b23e933e0212424202fb1e6c5a",
+  "counts": {
+    "ai_direct": 16,
+    "ai_probable": 0,
+    "ai_strong": 30001,
+    "deterministicPct": 100.0,
+    "eligible": 30017,
+    "excluded": 0,
+    "linkedPct": 100.0,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "high",
+  "derivedAt": 1798531239845400900,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 30000,
+        "deterministicPct": 100.0,
+        "eligible": 30000,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "prov-test/claude-big.js",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 30000,
+          "endLineExclusive": 30001,
+          "limitingBasis": [],
+          "operation": "Bash",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ai_direct": 16,
+        "ai_probable": 0,
+        "ai_strong": 1,
+        "deterministicPct": 100.0,
+        "eligible": 17,
+        "excluded": 0,
+        "linkedPct": 100.0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "prov-test/claude-small.js",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_strong",
+          "confidenceBand": "high",
+          "endLine": 1,
+          "endLineExclusive": 2,
+          "limitingBasis": [],
+          "operation": "Bash",
+          "primaryBasis": "EXACT_FRAGMENT_MATCH",
+          "score": 0.92,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 4,
+          "endLineExclusive": 5,
+          "limitingBasis": [],
+          "operation": "claude_write",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 2,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 14,
+          "endLineExclusive": 15,
+          "limitingBasis": [],
+          "operation": "claude_write",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "ai_direct",
+          "confidenceBand": "high",
+          "endLine": 19,
+          "endLineExclusive": 20,
+          "limitingBasis": [],
+          "operation": "claude_write",
+          "primaryBasis": "DIRECT_ACCEPTED_EDIT",
+          "score": 1.0,
+          "scoreProfile": "score-v1",
+          "startLine": 16,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v8",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "claude-code",
+      "toolId": "claude-code"
+    }
+  ]
+}
