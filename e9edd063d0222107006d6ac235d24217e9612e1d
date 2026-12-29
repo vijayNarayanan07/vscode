@@ -1,0 +1,53 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "e9edd063d0222107006d6ac235d24217e9612e1d",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": null,
+    "eligible": 0,
+    "excluded": 3,
+    "linkedPct": null,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "coverageBand": "none",
+  "derivedAt": 1798532049421556000,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": null,
+        "eligible": 0,
+        "excluded": 3,
+        "linkedPct": null,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "path": "prov-test/yarn.lock",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "excluded",
+          "confidenceBand": "none",
+          "endLine": 3,
+          "endLineExclusive": 4,
+          "exclusionClassifier": "exclusion-v1",
+          "exclusionReason": "LOCKFILE",
+          "limitingBasis": [],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 1,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v8",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": []
+}
