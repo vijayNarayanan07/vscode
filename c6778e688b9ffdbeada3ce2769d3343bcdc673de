@@ -1,0 +1,76 @@
+{
+  "algorithmVersion": "deterministic-v1",
+  "commit": "c6778e688b9ffdbeada3ce2769d3343bcdc673de",
+  "counts": {
+    "ai_direct": 0,
+    "ai_probable": 0,
+    "ai_strong": 0,
+    "deterministicPct": 0.0,
+    "eligible": 6,
+    "excluded": 0,
+    "linkedPct": 16.7,
+    "mixed": 1,
+    "unknown": 5
+  },
+  "coverageBand": "low",
+  "derivedAt": 1798531861582166200,
+  "files": [
+    {
+      "counts": {
+        "ai_direct": 0,
+        "ai_probable": 0,
+        "ai_strong": 0,
+        "deterministicPct": 0.0,
+        "eligible": 6,
+        "excluded": 0,
+        "linkedPct": 16.7,
+        "mixed": 1,
+        "unknown": 5
+      },
+      "path": "prov-test/claude-small.js",
+      "ranges": [
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "mixed",
+          "confidenceBand": "high",
+          "endLine": 6,
+          "endLineExclusive": 7,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT_IN_FILE",
+            "CONFLICTING_EVIDENCE",
+            "X_UNOBSERVED_EDIT"
+          ],
+          "operation": "claude_write",
+          "primaryBasis": "CONFLICTING_EVIDENCE",
+          "score": 0.84,
+          "scoreProfile": "score-v1",
+          "startLine": 6,
+          "supportingBasis": []
+        },
+        {
+          "algorithmProfile": "deterministic-v1",
+          "category": "unknown",
+          "confidenceBand": "none",
+          "endLine": 26,
+          "endLineExclusive": 27,
+          "limitingBasis": [
+            "X_UNOBSERVED_EDIT"
+          ],
+          "score": null,
+          "scoreProfile": "score-v1",
+          "startLine": 22,
+          "supportingBasis": []
+        }
+      ]
+    }
+  ],
+  "lineSurvivalVersion": "unobserved-position-mapped-v8",
+  "repoId": "82ecea8ad5090c0735a1419ee1e73701ad9a110aee0aa756ec6cf6b87ceeb3d8",
+  "schemaVersion": 1,
+  "tools": [
+    {
+      "adapterId": "claude-code",
+      "toolId": "claude-code"
+    }
+  ]
+}
