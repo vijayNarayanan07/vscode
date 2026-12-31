@@ -18,3 +18,7 @@ export function isEven(value: number): boolean {
 }
 export const square = (value: number): number => value * value;
 export const negate = (value: number): number => -value;
+
+export function trim(value: string): string {
+	return value.trim();
+}
